@@ -1,0 +1,14 @@
+[project]
+name = "agent4target-poc"
+version = "0.1.0"
+description = "Agent-based evidence aggregation toolkit for therapeutic target identification"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.0",
+    "langgraph>=0.2",
+    "langchain-core",
+    "requests",
+    "click",
+    "rich",
+]
